@@ -6,7 +6,7 @@
 <p>
   <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Platform-Android-brightgreen.svg" alt="Platform"></a>
   <a href="https://www.khronos.org/opengles/"><img src="https://img.shields.io/badge/Engine-C++%20%7C%20OpenGL%20ES-blue.svg" alt="Engine"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
+  <a href="https://jsan971.github.io/privacy"><img src="https://img.shields.io/badge/Privacy%20Policy-View-lightgrey.svg" alt="Privacy Policy"></a>
 </p>
 
 </div>
@@ -39,5 +39,7 @@ Players guide a customizable sci-fi spaceship (or their finger) through procedur
 
 ---
 
-## 📜 License
-Distributed under the MIT License. See `LICENSE` for more information.
+## 📜 Copyright & Privacy
+© 2026 Neon Trace. All rights reserved.
+
+* [Privacy Policy](https://jsan971.github.io/privacy)
