@@ -1,11 +1,13 @@
 <div align="center">
 
-# 🌌 Neon Trace: Endless Sci-Fi Tracer
-*Dive into the neon grid. Trace the path. Outrun the void.*
+<h1>🌌 Neon Trace: Endless Sci-Fi Tracer</h1>
+<p><em>Dive into the neon grid. Trace the path. Outrun the void.</em></p>
 
-[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen.svg)](https://developer.android.com)
-[![Engine](https://img.shields.io/badge/Engine-C++%20%7C%20OpenGL%20ES-blue.svg)](https://www.khronos.org/opengles/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p>
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Platform-Android-brightgreen.svg" alt="Platform"></a>
+  <a href="https://www.khronos.org/opengles/"><img src="https://img.shields.io/badge/Engine-C++%20%7C%20OpenGL%20ES-blue.svg" alt="Engine"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
+</p>
 
 </div>
 
